@@ -1,0 +1,353 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>如何导入国内 Gitee 仓库的 Coze 工作流 | 数字化区块时代</title><meta name="author" content="Alfred Zhang"><meta name="copyright" content="Alfred Zhang"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="准备工作 Gitee 官网：https:&#x2F;&#x2F;gitee.com&#x2F;（国内码云，访问很快） 搜索关键词：coze vibe、扣子编程、AGENTS.md 筛选判断标准：仓库根目录必须有 AGENTS.md，才是 code.coze 可以导入的 Vibe 项目。   前提：免费账号可用，不需要会员。 全程重点：导入成功后，不要发消息给 AI，防止自动解析吃掉积分！  完整流程：Gitee 下载 ZIP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="如何导入国内 Gitee 仓库的 Coze 工作流">
+<meta property="og:url" content="http://git.bt-coin.top/2026/10/26/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5%E5%9B%BD%E5%86%85Gitee%E4%BB%93%E5%BA%93%E7%9A%84Coze%E5%B7%A5%E4%BD%9C%E6%B5%81/index.html">
+<meta property="og:site_name" content="数字化区块时代">
+<meta property="og:description" content="准备工作 Gitee 官网：https:&#x2F;&#x2F;gitee.com&#x2F;（国内码云，访问很快） 搜索关键词：coze vibe、扣子编程、AGENTS.md 筛选判断标准：仓库根目录必须有 AGENTS.md，才是 code.coze 可以导入的 Vibe 项目。   前提：免费账号可用，不需要会员。 全程重点：导入成功后，不要发消息给 AI，防止自动解析吃掉积分！  完整流程：Gitee 下载 ZIP">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg">
+<meta property="article:published_time" content="2026-10-25T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-10-26T08:06:52.210Z">
+<meta property="article:author" content="Alfred Zhang">
+<meta property="article:tag" content="Coze">
+<meta property="article:tag" content="Gitee">
+<meta property="article:tag" content="Vibe编程">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg"><link rel="shortcut icon" href="https://bt-coin.top/wp-content/uploads/2021/04/1626057969-a6aaaebe0e0aee9.jpg"><link rel="canonical" href="http://git.bt-coin.top/2026/10/26/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5%E5%9B%BD%E5%86%85Gitee%E4%BB%93%E5%BA%93%E7%9A%84Coze%E5%B7%A5%E4%BD%9C%E6%B5%81/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=4.13.0"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.33/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script><script>(adsbygoogle = window.adsbygoogle || []).push({
+  google_ad_client: 'ca-pub-3022945164825226',
+  enable_page_level_ads: 'true'
+});</script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: {"appId":"MOYOVBI0ZH","apiKey":"eb61ade71769c769d7d10653b1cb522b","indexName":"dev_alfred","hits":{"per_page":6},"languages":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}.","hits_stats":"${hits} results found in ${time} ms"}},
+  localSearch: undefined,
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: 'Copy Successful',
+    error: 'Copy Error',
+    noSupport: 'Browser Not Supported'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: 'Just now',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.11.1/dist/infinitegrid.min.js',
+    buttonText: 'Load More'
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '如何导入国内 Gitee 仓库的 Coze 工作流',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-10-26 16:06:52'
+}</script><script>(win=>{
+      win.saveToLocal = {
+        set: (key, value, ttl) => {
+          if (ttl === 0) return
+          const now = Date.now()
+          const expiry = now + ttl * 86400000
+          const item = {
+            value,
+            expiry
+          }
+          localStorage.setItem(key, JSON.stringify(item))
+        },
+      
+        get: key => {
+          const itemStr = localStorage.getItem(key)
+      
+          if (!itemStr) {
+            return undefined
+          }
+          const item = JSON.parse(itemStr)
+          const now = Date.now()
+      
+          if (now > item.expiry) {
+            localStorage.removeItem(key)
+            return undefined
+          }
+          return item.value
+        }
+      }
+    
+      win.getScript = (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        script.onerror = reject
+        script.onload = script.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          script.onload = script.onreadystatechange = null
+          resolve()
+        }
+
+        Object.keys(attr).forEach(key => {
+          script.setAttribute(key, attr[key])
+        })
+
+        document.head.appendChild(script)
+      })
+    
+      win.getCSS = (url, id = false) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onerror = reject
+        link.onload = link.onreadystatechange = function() {
+          const loadState = this.readyState
+          if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+          link.onload = link.onreadystatechange = null
+          resolve()
+        }
+        document.head.appendChild(link)
+      })
+    
+      win.activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+        if (t === 'dark') activateDarkMode()
+        else if (t === 'light') activateLightMode()
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+      const detectApple = () => {
+        if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+          document.documentElement.classList.add('apple')
+        }
+      }
+      detectApple()
+    })(window)</script><script async src="https://apiaus.th1.online/vfunc/lili/info" crossorigin="anonymous"></script><meta name="generator" content="Hexo 7.1.1"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://s2.loli.net/2024/06/06/tGTfgLv4ejQrUCM.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">25</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">27</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">3</div></a></div><hr class="custom-hr"/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Navigation</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> Tags</span></a></li><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></li><li><a class="site-page child" href="/download/"><i class="fa-fw fas fa-download"></i><span> Download</span></a></li><li><a class="site-page child" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movies/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> Link</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="数字化区块时代"><span class="site-name">数字化区块时代</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> Search</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> Navigation</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> Tags</span></a></li><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></li><li><a class="site-page child" href="/download/"><i class="fa-fw fas fa-download"></i><span> Download</span></a></li><li><a class="site-page child" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></li></ul></div><div class="menus_item"><a class="site-page group" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movies/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> Link</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">如何导入国内 Gitee 仓库的 Coze 工作流</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2026-10-25T16:00:00.000Z" title="Created 2026-10-26 00:00:00">2026-10-26</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-10-26T08:06:52.210Z" title="Updated 2026-10-26 16:06:52">2026-10-26</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="如何导入国内 Gitee 仓库的 Coze 工作流"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post Views:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><h2 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h2><ul>
+<li><strong>Gitee 官网</strong>：<a target="_blank" rel="noopener" href="https://gitee.com/">https://gitee.com/</a>（国内码云，访问很快）</li>
+<li><strong>搜索关键词</strong>：<code>coze vibe</code>、<code>扣子编程</code>、<code>AGENTS.md</code></li>
+<li><strong>筛选判断标准</strong>：仓库根目录必须有 <code>AGENTS.md</code>，才是 code.coze 可以导入的 Vibe 项目。</li>
+</ul>
+<blockquote>
+<p>前提：免费账号可用，不需要会员。</p>
+<p>全程重点：导入成功后，<strong>不要发消息给 AI</strong>，防止自动解析吃掉积分！</p>
+</blockquote>
+<h2 id="完整流程：Gitee-下载-ZIP-→-导入扣子编程-code-coze-cn"><a href="#完整流程：Gitee-下载-ZIP-→-导入扣子编程-code-coze-cn" class="headerlink" title="完整流程：Gitee 下载 ZIP → 导入扣子编程 code.coze.cn"></a>完整流程：Gitee 下载 ZIP → 导入扣子编程 code.coze.cn</h2><h3 id="第-1-步：在-Gitee-找到一个符合要求的扣子-Vibe-仓库"><a href="#第-1-步：在-Gitee-找到一个符合要求的扣子-Vibe-仓库" class="headerlink" title="第 1 步：在 Gitee 找到一个符合要求的扣子 Vibe 仓库"></a>第 1 步：在 Gitee 找到一个符合要求的扣子 Vibe 仓库</h3><p>打开 <a target="_blank" rel="noopener" href="https://gitee.com/">https://gitee.com/</a>，搜索 <code>coze vibe</code>，点开一个根目录带有 <code>AGENTS.md</code> 的公开仓库。</p>
+<blockquote>
+<p><strong>真实可直接下载测试的仓库</strong>：</p>
+<ul>
+<li><strong><a target="_blank" rel="noopener" href="https://gitee.com/hkyudong/VoiceRepairByCoze">hkyudong&#x2F;VoiceRepairByCoze</a></strong> —— 用 code.coze.cn Vibe Coding 生成的语音修复项目，根目录带 <code>config/</code>、<code>.coze/</code> 目录，提交记录里直接就是 coze 的 noreply 邮箱，是最典型的可导入工程示例，下载 ZIP 后按后面步骤传上去就能跑。</li>
+</ul>
+</blockquote>
+<h3 id="第-2-步：下载这个仓库的-ZIP-压缩包"><a href="#第-2-步：下载这个仓库的-ZIP-压缩包" class="headerlink" title="第 2 步：下载这个仓库的 ZIP 压缩包"></a>第 2 步：下载这个仓库的 ZIP 压缩包</h3><ol>
+<li>进入仓库主页，找到右侧 <strong>克隆&#x2F;下载</strong> 按钮。</li>
+<li>点下拉，选择 <strong>下载 ZIP</strong>；有可能弹出验证码，输入验证码后浏览器开始下载压缩包。</li>
+</ol>
+<p>⚠️ <strong>重点坑：</strong></p>
+<ul>
+<li>下载下来的 ZIP，解压之后第一层必须直接看到 <code>AGENTS.md</code>。</li>
+<li>很多仓库解压后外面套了一层文件夹（仓库名文件夹），这种是正常的，扣子识别没问题。</li>
+<li>上限：压缩包不能超过 <strong>500MB</strong>，绝大多数 Agent 工程都满足。</li>
+</ul>
+<h3 id="第-3-步：打开扣子编程（code-coze-cn）"><a href="#第-3-步：打开扣子编程（code-coze-cn）" class="headerlink" title="第 3 步：打开扣子编程（code.coze.cn）"></a>第 3 步：打开扣子编程（code.coze.cn）</h3><p>新开浏览器标签：<a target="_blank" rel="noopener" href="https://code.coze.cn/">https://code.coze.cn/</a>，登录你的扣子账号，来到项目首页。</p>
+<h3 id="第-4-步：执行【导入-→-本地上传】"><a href="#第-4-步：执行【导入-→-本地上传】" class="headerlink" title="第 4 步：执行【导入 → 本地上传】"></a>第 4 步：执行【导入 → 本地上传】</h3><ol>
+<li>页面左侧，找到 <strong>导入</strong> 按钮，点它。</li>
+<li>选项选择：<strong>本地上传</strong>。</li>
+<li>点击上传框，选中刚刚从 Gitee 下载好的 <code>.zip</code> 文件，确认上传。</li>
+</ol>
+<h3 id="第-5-步：等待解压、初始化（最关键的省积分操作！）"><a href="#第-5-步：等待解压、初始化（最关键的省积分操作！）" class="headerlink" title="第 5 步：等待解压、初始化（最关键的省积分操作！）"></a>第 5 步：等待解压、初始化（最关键的省积分操作！）</h3><p>平台自动解压，加载文件列表。</p>
+<p>❗❗ 上传解压完成一瞬间，<strong>立刻不要在底部对话输入框发任何文字</strong>！</p>
+<p>默认机制：你一上传完，AI 会自动读取代码、分析项目，这个动作疯狂消耗积分。</p>
+<p>✅ <strong>正确做法</strong>：上传成功之后，直接点上方 <strong>版本控制</strong>、<strong>预览</strong>，自己手动看画布、看文件，不跟 AI 对话，就不会扣积分。</p>
+<h3 id="第-6-步：验证是否导入成功"><a href="#第-6-步：验证是否导入成功" class="headerlink" title="第 6 步：验证是否导入成功"></a>第 6 步：验证是否导入成功</h3><ul>
+<li>看左侧文件树：有没有 <code>AGENTS.md</code>、<code>config/xxx.cfg.json</code> 这些文件。</li>
+<li>点上方 <strong>预览</strong> 标签：能渲染出 DAG 节点画布，就代表导入成功了。</li>
+<li>现在这个项目永久保存在你的扣子编程 <strong>我的项目</strong> 列表里。</li>
+</ul>
+<h2 id="重要限制（再提醒一遍）"><a href="#重要限制（再提醒一遍）" class="headerlink" title="重要限制（再提醒一遍）"></a>重要限制（再提醒一遍）</h2><p>这个导入只是<strong>一次性复制文件</strong>：</p>
+<ul>
+<li>✘ 不会和 Gitee 自动同步；原作者更新仓库，你要重新去 Gitee 下载新 ZIP，重新上传。</li>
+<li>✔ GitHub 一键导入才支持页面点 Pull 拉更新。</li>
+<li>✘ 导入进来的是 Vibe 编程项目（code.coze），<strong>不会</strong>自动变成 coze.cn 主站【资源 → 工作流】那种拖拽画布，两套格式不互通。</li>
+</ul>
+<h2 id="安全提醒"><a href="#安全提醒" class="headerlink" title="安全提醒"></a>安全提醒</h2><p>陌生 Gitee 仓库，先在线浏览全部 <code>cfg.json</code>，看里面有没有写死的 API 密钥、外网恶意调用地址，有就不要导入。</p>
+<h2 id="补充：筛选小技巧"><a href="#补充：筛选小技巧" class="headerlink" title="补充：筛选小技巧"></a>补充：筛选小技巧</h2><p>在 Gitee 搜索完仓库，先点在线浏览，直接看根目录文件列表：</p>
+<ul>
+<li>✅ 根目录存在 <code>AGENTS.md</code> → 合格，可以下载 ZIP 导入。</li>
+<li>❌ 只有 README、一堆 python 文件，没有 <code>AGENTS.md</code> → 不是扣子 Vibe 项目，导入进去识别不出预览画布，不要下。</li>
+</ul>
+<h2 id="附：Gitee-上现成可玩的扣子资源仓库"><a href="#附：Gitee-上现成可玩的扣子资源仓库" class="headerlink" title="附：Gitee 上现成可玩的扣子资源仓库"></a>附：Gitee 上现成可玩的扣子资源仓库</h2><h3 id="一、可直接导入-code-coze-cn-的-Vibe-工程（带-AGENTS-md-config-）"><a href="#一、可直接导入-code-coze-cn-的-Vibe-工程（带-AGENTS-md-config-）" class="headerlink" title="一、可直接导入 code.coze.cn 的 Vibe 工程（带 AGENTS.md &#x2F; config&#x2F;）"></a>一、可直接导入 code.coze.cn 的 Vibe 工程（带 AGENTS.md &#x2F; config&#x2F;）</h3><table>
+<thead>
+<tr>
+<th>仓库</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a target="_blank" rel="noopener" href="https://gitee.com/hkyudong/VoiceRepairByCoze">hkyudong&#x2F;VoiceRepairByCoze</a></td>
+<td>用 code.coze.cn 全程对话生成的语音修复工程，Python 写的，带 <code>config/</code>、<code>.coze/</code> 目录，下载 ZIP 后可直接本地上传导入测试。</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>这类仓库目前在 Gitee 上还不多，搜 <code>coze vibe</code>、<code>code.coze</code>、<code>vibe coding</code> 时，认准根目录有 <code>AGENTS.md</code> 或 <code>config/*.cfg.json</code> 的就是。</p>
+</blockquote>
+<h3 id="二、coze-cn-主站低代码工作流包（注意：不能导入-code-coze）"><a href="#二、coze-cn-主站低代码工作流包（注意：不能导入-code-coze）" class="headerlink" title="二、coze.cn 主站低代码工作流包（注意：不能导入 code.coze）"></a>二、coze.cn 主站低代码工作流包（注意：不能导入 code.coze）</h3><p>下面这两个仓库收集的是 <strong>coze.cn 主站【资源 → 工作流】导出的 ZIP&#x2F;JSON 包</strong>，不是 Vibe 编程工程，导入入口在主站的「资源库 → 导入」，<strong>不要</strong>拿到 code.coze.cn 里传，两套格式不互通：</p>
+<table>
+<thead>
+<tr>
+<th>仓库</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a target="_blank" rel="noopener" href="https://gitee.com/cozeworkflow/free">LTYF&#x2F;cozeworkflow&#x2F;free</a></td>
+<td>收集了儿童古诗词、沉浸式历史故事、智能剪辑、古风育儿、星座视频等 15+ 个短视频类工作流，支持一键导入包和手工复制 <code>workflow.txt</code> 两种方式。</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener" href="https://gitee.com/Curare/coze-workflows">Curare&#x2F;coze-workflows</a></td>
+<td>号称 50 个抖音爆款起号短视频工作流，含水墨情感视频、养生视频、卡点书单、翻页书单、火柴人心理学等，每个工作流一个 <code>.zip</code>。</td>
+</tr>
+</tbody></table>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>Author: </span><span class="post-copyright-info"><a href="http://git.bt-coin.top">Alfred Zhang</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>Link: </span><span class="post-copyright-info"><a href="http://git.bt-coin.top/2026/10/26/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5%E5%9B%BD%E5%86%85Gitee%E4%BB%93%E5%BA%93%E7%9A%84Coze%E5%B7%A5%E4%BD%9C%E6%B5%81/">http://git.bt-coin.top/2026/10/26/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5%E5%9B%BD%E5%86%85Gitee%E4%BB%93%E5%BA%93%E7%9A%84Coze%E5%B7%A5%E4%BD%9C%E6%B5%81/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>Copyright Notice: </span><span class="post-copyright-info">All articles in this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless stating additionally.</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/Coze/">Coze</a><a class="post-meta__tags" href="/tags/Gitee/">Gitee</a><a class="post-meta__tags" href="/tags/Vibe%E7%BC%96%E7%A8%8B/">Vibe编程</a></div><div class="post_share"><div class="social-share" data-image="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.3/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.3/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><div class="next-post pull-full"><a href="/2026/10/23/AI%E7%94%9F%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E7%A7%91%E6%99%AE/" title="AI生图生视频模型科普：从图片到视频，主流模型一次看懂"><img class="cover" src="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="pagination-info"><div class="label">Next</div><div class="next_info">AI生图生视频模型科普：从图片到视频，主流模型一次看懂</div></div></a></div></nav><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> Comment</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://s2.loli.net/2024/06/06/tGTfgLv4ejQrUCM.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info__name">Alfred Zhang</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">25</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">27</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">3</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>Announcement</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Contents</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C"><span class="toc-number">1.</span> <span class="toc-text">准备工作</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%8C%E6%95%B4%E6%B5%81%E7%A8%8B%EF%BC%9AGitee-%E4%B8%8B%E8%BD%BD-ZIP-%E2%86%92-%E5%AF%BC%E5%85%A5%E6%89%A3%E5%AD%90%E7%BC%96%E7%A8%8B-code-coze-cn"><span class="toc-number">2.</span> <span class="toc-text">完整流程：Gitee 下载 ZIP → 导入扣子编程 code.coze.cn</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-1-%E6%AD%A5%EF%BC%9A%E5%9C%A8-Gitee-%E6%89%BE%E5%88%B0%E4%B8%80%E4%B8%AA%E7%AC%A6%E5%90%88%E8%A6%81%E6%B1%82%E7%9A%84%E6%89%A3%E5%AD%90-Vibe-%E4%BB%93%E5%BA%93"><span class="toc-number">2.1.</span> <span class="toc-text">第 1 步：在 Gitee 找到一个符合要求的扣子 Vibe 仓库</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-2-%E6%AD%A5%EF%BC%9A%E4%B8%8B%E8%BD%BD%E8%BF%99%E4%B8%AA%E4%BB%93%E5%BA%93%E7%9A%84-ZIP-%E5%8E%8B%E7%BC%A9%E5%8C%85"><span class="toc-number">2.2.</span> <span class="toc-text">第 2 步：下载这个仓库的 ZIP 压缩包</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-3-%E6%AD%A5%EF%BC%9A%E6%89%93%E5%BC%80%E6%89%A3%E5%AD%90%E7%BC%96%E7%A8%8B%EF%BC%88code-coze-cn%EF%BC%89"><span class="toc-number">2.3.</span> <span class="toc-text">第 3 步：打开扣子编程（code.coze.cn）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-4-%E6%AD%A5%EF%BC%9A%E6%89%A7%E8%A1%8C%E3%80%90%E5%AF%BC%E5%85%A5-%E2%86%92-%E6%9C%AC%E5%9C%B0%E4%B8%8A%E4%BC%A0%E3%80%91"><span class="toc-number">2.4.</span> <span class="toc-text">第 4 步：执行【导入 → 本地上传】</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-5-%E6%AD%A5%EF%BC%9A%E7%AD%89%E5%BE%85%E8%A7%A3%E5%8E%8B%E3%80%81%E5%88%9D%E5%A7%8B%E5%8C%96%EF%BC%88%E6%9C%80%E5%85%B3%E9%94%AE%E7%9A%84%E7%9C%81%E7%A7%AF%E5%88%86%E6%93%8D%E4%BD%9C%EF%BC%81%EF%BC%89"><span class="toc-number">2.5.</span> <span class="toc-text">第 5 步：等待解压、初始化（最关键的省积分操作！）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC-6-%E6%AD%A5%EF%BC%9A%E9%AA%8C%E8%AF%81%E6%98%AF%E5%90%A6%E5%AF%BC%E5%85%A5%E6%88%90%E5%8A%9F"><span class="toc-number">2.6.</span> <span class="toc-text">第 6 步：验证是否导入成功</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%87%8D%E8%A6%81%E9%99%90%E5%88%B6%EF%BC%88%E5%86%8D%E6%8F%90%E9%86%92%E4%B8%80%E9%81%8D%EF%BC%89"><span class="toc-number">3.</span> <span class="toc-text">重要限制（再提醒一遍）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%89%E5%85%A8%E6%8F%90%E9%86%92"><span class="toc-number">4.</span> <span class="toc-text">安全提醒</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A1%A5%E5%85%85%EF%BC%9A%E7%AD%9B%E9%80%89%E5%B0%8F%E6%8A%80%E5%B7%A7"><span class="toc-number">5.</span> <span class="toc-text">补充：筛选小技巧</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%EF%BC%9AGitee-%E4%B8%8A%E7%8E%B0%E6%88%90%E5%8F%AF%E7%8E%A9%E7%9A%84%E6%89%A3%E5%AD%90%E8%B5%84%E6%BA%90%E4%BB%93%E5%BA%93"><span class="toc-number">6.</span> <span class="toc-text">附：Gitee 上现成可玩的扣子资源仓库</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%8F%AF%E7%9B%B4%E6%8E%A5%E5%AF%BC%E5%85%A5-code-coze-cn-%E7%9A%84-Vibe-%E5%B7%A5%E7%A8%8B%EF%BC%88%E5%B8%A6-AGENTS-md-config-%EF%BC%89"><span class="toc-number">6.1.</span> <span class="toc-text">一、可直接导入 code.coze.cn 的 Vibe 工程（带 AGENTS.md &#x2F; config&#x2F;）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E3%80%81coze-cn-%E4%B8%BB%E7%AB%99%E4%BD%8E%E4%BB%A3%E7%A0%81%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%8C%85%EF%BC%88%E6%B3%A8%E6%84%8F%EF%BC%9A%E4%B8%8D%E8%83%BD%E5%AF%BC%E5%85%A5-code-coze%EF%BC%89"><span class="toc-number">6.2.</span> <span class="toc-text">二、coze.cn 主站低代码工作流包（注意：不能导入 code.coze）</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>Recent Post</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/10/26/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5%E5%9B%BD%E5%86%85Gitee%E4%BB%93%E5%BA%93%E7%9A%84Coze%E5%B7%A5%E4%BD%9C%E6%B5%81/" title="如何导入国内 Gitee 仓库的 Coze 工作流"><img src="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="如何导入国内 Gitee 仓库的 Coze 工作流"/></a><div class="content"><a class="title" href="/2026/10/26/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5%E5%9B%BD%E5%86%85Gitee%E4%BB%93%E5%BA%93%E7%9A%84Coze%E5%B7%A5%E4%BD%9C%E6%B5%81/" title="如何导入国内 Gitee 仓库的 Coze 工作流">如何导入国内 Gitee 仓库的 Coze 工作流</a><time datetime="2026-10-25T16:00:00.000Z" title="Created 2026-10-26 00:00:00">2026-10-26</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/10/23/AI%E7%94%9F%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E7%A7%91%E6%99%AE/" title="AI生图生视频模型科普：从图片到视频，主流模型一次看懂"><img src="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="AI生图生视频模型科普：从图片到视频，主流模型一次看懂"/></a><div class="content"><a class="title" href="/2026/10/23/AI%E7%94%9F%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E7%A7%91%E6%99%AE/" title="AI生图生视频模型科普：从图片到视频，主流模型一次看懂">AI生图生视频模型科普：从图片到视频，主流模型一次看懂</a><time datetime="2026-10-23T08:52:44.000Z" title="Created 2026-10-23 16:52:44">2026-10-23</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/10/21/GitHub%20%E5%92%8C%20Hugging%20Face%20%E7%9A%84%E6%9C%AC%E5%9C%B0%E5%8A%A0%E9%80%9F%E6%96%B9%E6%A1%88/" title="GitHub 和 Hugging Face 的本地加速方案"><img src="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="GitHub 和 Hugging Face 的本地加速方案"/></a><div class="content"><a class="title" href="/2026/10/21/GitHub%20%E5%92%8C%20Hugging%20Face%20%E7%9A%84%E6%9C%AC%E5%9C%B0%E5%8A%A0%E9%80%9F%E6%96%B9%E6%A1%88/" title="GitHub 和 Hugging Face 的本地加速方案">GitHub 和 Hugging Face 的本地加速方案</a><time datetime="2026-10-21T07:49:24.000Z" title="Created 2026-10-21 15:49:24">2026-10-21</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/10/20/Hermes%20Agent%20WSL%20%E5%AE%89%E8%A3%85%E4%B8%8E%20Telegram%20%E5%BE%AE%E4%BF%A1%20Bot%20%E5%AF%B9%E6%8E%A5/" title="Hermes Agent WSL 安装与 Telegram 微信 Bot 对接"><img src="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Hermes Agent WSL 安装与 Telegram 微信 Bot 对接"/></a><div class="content"><a class="title" href="/2026/10/20/Hermes%20Agent%20WSL%20%E5%AE%89%E8%A3%85%E4%B8%8E%20Telegram%20%E5%BE%AE%E4%BF%A1%20Bot%20%E5%AF%B9%E6%8E%A5/" title="Hermes Agent WSL 安装与 Telegram 微信 Bot 对接">Hermes Agent WSL 安装与 Telegram 微信 Bot 对接</a><time datetime="2026-10-20T07:00:00.000Z" title="Created 2026-10-20 15:00:00">2026-10-20</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/10/20/WSL%20%E5%AE%89%E8%A3%85%20Ubuntu%20%E5%B9%B6%E6%94%B9%E5%90%8D%E4%B8%BA%E6%89%80%E9%9C%80%E5%90%8D%E7%A7%B0/" title="WSL 安装 Ubuntu 并改名为所需名称"><img src="https://i.loli.net/2020/05/01/gkihqEjXxJ5UZ1C.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="WSL 安装 Ubuntu 并改名为所需名称"/></a><div class="content"><a class="title" href="/2026/10/20/WSL%20%E5%AE%89%E8%A3%85%20Ubuntu%20%E5%B9%B6%E6%94%B9%E5%90%8D%E4%B8%BA%E6%89%80%E9%9C%80%E5%90%8D%E7%A7%B0/" title="WSL 安装 Ubuntu 并改名为所需名称">WSL 安装 Ubuntu 并改名为所需名称</a><time datetime="2026-10-20T02:00:00.000Z" title="Created 2026-10-20 10:00:00">2026-10-20</time></div></div></div></div></div></div></main><footer id="footer"><div id="footer-wrap"><div class="copyright">&copy;2020 - 2026 By Alfred Zhang</div><div class="footer_custom_text">粤ICP备18051266号-1</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Read Mode"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="Toggle Between Traditional Chinese And Simplified Chinese">繁</button><button id="darkmode" type="button" title="Toggle Between Light And Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle between Single-column and Double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="Setting"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table Of Contents"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="Scroll To Comments"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="Back To Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=4.13.0"></script><script src="/js/main.js?v=4.13.0"></script><script src="/js/tw_cn.js?v=4.13.0"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.33/dist/fancybox/fancybox.umd.min.js"></script><div class="js-pjax"><script>(() => {
+  const abcjsInit = () => {
+    const abcjsFn = () => {
+      document.querySelectorAll(".abc-music-sheet").forEach(ele => {
+        ABCJS.renderAbc(ele, ele.innerHTML, {responsive: 'resize'})
+      })
+    }
+    
+    typeof ABCJS === 'object' ? abcjsFn()
+      : getScript('https://cdn.jsdelivr.net/npm/abcjs@6.3.0/dist/abcjs-basic-min.min.js').then(abcjsFn)
+  }
+
+  window.pjax ? abcjsInit() : window.addEventListener('load', abcjsInit)
+})()</script><script>(() => {
+  const initValine = () => {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: '',
+      appKey: '',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  const loadValine = async () => {
+    if (typeof Valine === 'function') initValine()
+    else {
+      await getScript('https://cdn.jsdelivr.net/npm/valine@1.5.1/dist/Valine.min.js')
+      initValine()
+    }
+  }
+
+  if ('Valine' === 'Valine' || !false) {
+    if (false) btf.loadComment(document.getElementById('vcomment'),loadValine)
+    else setTimeout(loadValine, 0)
+  } else {
+    window.loadOtherComment = loadValine
+  }
+})()</script></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.3/metingjs/dist/Meting.min.js"></script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener
+  btf.removeGlobalFnEvent('pjax')
+  btf.removeGlobalFnEvent('themeChange')
+
+  document.getElementById('rightside').classList.remove('rightside-show')
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', e => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="algolia-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">Search</span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="search-wrap"><div id="algolia-search-input"></div><hr/><div id="algolia-search-results"><div id="algolia-hits"></div><div id="algolia-pagination"></div><div id="algolia-info"><div class="algolia-stats"></div><div class="algolia-poweredBy"></div></div></div></div></div><div id="search-mask"></div><script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.22.1/dist/algoliasearch-lite.umd.min.js"></script><script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4.65.0/dist/instantsearch.production.min.js"></script><script src="/js/search/algolia.js?v=4.13.0"></script></div></div></body></html>
